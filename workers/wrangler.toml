@@ -1,0 +1,8 @@
+name = "nexus-quiz-gemini-proxy"
+main = "gemini-proxy.js"
+compatibility_date = "2026-01-01"
+
+# Deploy steps:
+# 1. cd workers
+# 2. npx wrangler secret put GEMINI_API_KEY
+# 3. npx wrangler deploy

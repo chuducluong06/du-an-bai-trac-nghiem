@@ -1,0 +1,28 @@
+# Environment variables & secrets (NEVER commit real API keys)
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Dependencies & build/deploy outputs
+node_modules/
+.vercel/
+.wrangler/
+dist/
+
+# Backup & temporary files
+*.backup.html
+*backup*.html
+*.bak
+*.tmp
+*.log
+npm-debug.log*
+
+# Editor / AI assistant local directories
+.qodo/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
